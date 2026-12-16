@@ -1,0 +1,14 @@
+*
+!.cade
+!.editorconfig
+!.envrc
+!.github/
+!.github/**
+!.gitignore
+!LICENSE
+!README.md
+!flake.lock
+!flake.nix
+
+!nix/
+!nix/**
