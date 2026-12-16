@@ -1,0 +1,7 @@
+{
+  "version": "ohm-1.100.0-18",
+  "sha256": {
+    "x86_64-linux": "6309c570aa970ced9ab285fd41d84716cee404fc5056f23d0d933699d57acda7",
+    "aarch64-darwin": "acd847ff44667395e0395f2fd26beafe12082366f999e3865e3b69144422be7b"
+  }
+}
